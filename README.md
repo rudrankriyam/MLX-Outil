@@ -26,12 +26,11 @@ The name **MLX Outil** is derived from the French word *outil*, which means "too
 
 ## Requirements
 
-- Xcode 15.0+
+- Xcode 26.0+ for the demo app
 - iOS 17.0+
 - macOS 14.0+
 - visionOS 1.0+
-- Swift 6.0
-- MLX Swift (latest version)
+- Swift 6.2+
 
 ## Installation
 

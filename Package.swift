@@ -12,7 +12,7 @@ let package = Package(
       targets: ["MLXTools"])
   ],
   dependencies: [
-    .package(url: "https://github.com/ml-explore/mlx-swift-lm", .upToNextMinor(from: "2.30.3"))
+    .package(url: "https://github.com/ml-explore/mlx-swift-lm", .upToNextMinor(from: "2.30.6"))
   ],
   targets: [
     .target(
@@ -24,7 +24,10 @@ let package = Package(
     ),
     .testTarget(
       name: "MLXToolsTests",
-      dependencies: ["MLXTools"],
+      dependencies: [
+        "MLXTools",
+        .product(name: "MLXLMCommon", package: "mlx-swift-lm")
+      ],
       path: "Tests/MLXToolsTests"
     )
   ]
